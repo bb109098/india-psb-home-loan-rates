@@ -1,0 +1,401 @@
+{
+  "name": "Home loan rates of Indian public sector banks",
+  "publisher": "OverPaidEMI",
+  "page": "https://www.overpaidemi.com/compare-home-loans/",
+  "check_record": "https://www.overpaidemi.com/rate-checks/",
+  "reuse": "Free. Name OverPaidEMI, link to the page and keep the date.",
+  "last_changed": "2026-12-24",
+  "repo_rate": {
+    "percent": 6,
+    "in_force_from": "2026-12-05",
+    "being_confirmed": false
+  },
+  "banks": [
+    {
+      "id": "union-bank-of-india",
+      "name": "Union Bank of India",
+      "page": "https://www.overpaidemi.com/home-loan-interest-rates/union-bank-of-india/",
+      "source": "https://www.unionbankofindia.bank.in/pdf/retail_roi.pdf",
+      "status": "confirmed",
+      "rate_from": 7.85,
+      "rate_to": 10.1,
+      "by_score": {
+        "750-799": {
+          "salaried": 8.1,
+          "self_employed": 8.15
+        },
+        "800+": {
+          "salaried": 7.9,
+          "self_employed": 7.9
+        }
+      },
+      "linked_to": "EBLR 8.75%",
+      "in_force_from": "2026-12-05",
+      "checked_on": "2026-12-24",
+      "rules": {
+        "income": "The bank publishes no share for EMIs.",
+        "lowest_score": null,
+        "age_to_apply": [
+          18,
+          74
+        ],
+        "repaid_by_age": {
+          "salaried": 75,
+          "self": 75
+        },
+        "takeover": "No special takeover rate. A top-up can be taken at the same time, at 0.75% more.",
+        "plot_only": "If you also take its loan to build, the plot loan can run 30 years.",
+        "source": "https://www.unionbankofindia.bank.in/en/details/home-loan",
+        "read_on": "2026-12-24",
+        "confirmed_with_bank_on": null
+      }
+    },
+    {
+      "id": "uco-bank",
+      "name": "UCO Bank",
+      "page": "https://www.overpaidemi.com/home-loan-interest-rates/uco-bank/",
+      "source": "https://www.uco.bank.in/repo-latest",
+      "status": "confirmed",
+      "rate_from": 7.9,
+      "rate_to": 10,
+      "by_score": {
+        "650-699": {
+          "salaried": 9.6,
+          "self_employed": 9.6
+        },
+        "700-749": {
+          "salaried": 8.6,
+          "self_employed": 8.6
+        },
+        "750-799": {
+          "salaried": 8.3,
+          "self_employed": 8.3
+        },
+        "800+": {
+          "salaried": 8.1,
+          "self_employed": 8.1
+        }
+      },
+      "linked_to": "UCO Float 8.80%",
+      "in_force_from": "2026-12-05",
+      "checked_on": "2026-12-24",
+      "rules": {
+        "income": "All deductions and EMIs take up to 60%, 70% or 75% of gross pay. Above ₹50,000 you must keep ₹20,000, and above ₹1 lakh ₹30,000. The page is older, so the bank may have changed it.",
+        "lowest_score": "It needs a score of 650, or 600 if your salary comes to a UCO account.",
+        "age_to_apply": [
+          21,
+          65
+        ],
+        "repaid_by_age": {
+          "salaried": 75,
+          "self": 75
+        },
+        "takeover": "No processing fee on a takeover.",
+        "plot_only": "It lends on a plot only together with building the house.",
+        "source": "https://www.uco.bank.in/home-loan",
+        "read_on": "2026-12-24",
+        "confirmed_with_bank_on": null
+      }
+    },
+    {
+      "id": "bank-of-baroda",
+      "name": "Bank of Baroda",
+      "page": "https://www.overpaidemi.com/home-loan-interest-rates/bank-of-baroda/",
+      "source": "https://bankofbaroda.bank.in/interest-rate-and-service-charges/retail-loans-interest-rates",
+      "status": "confirmed",
+      "rate_from": 7.9,
+      "rate_to": 9.65,
+      "by_score": null,
+      "linked_to": "BRLLR 8.65%",
+      "in_force_from": "2026-12-05",
+      "checked_on": "2026-12-24",
+      "rules": {
+        "income": "The bank shows two income tables, on net and on gross pay. We work out both and use the lower.",
+        "lowest_score": null,
+        "age_to_apply": [
+          21,
+          69
+        ],
+        "repaid_by_age": {
+          "salaried": 65,
+          "self": 65
+        },
+        "takeover": "It takes over loans at a flat fee of ₹8,500. After 12 EMIs it has a scheme that needs no income papers.",
+        "plot_only": "Swabhoomi plot loan: only RERA-approved projects, one plot a person, and the house built within 5 years.",
+        "source": "https://bankofbaroda.bank.in/loans/home-loan/baroda-home-loan",
+        "read_on": "2026-12-24",
+        "confirmed_with_bank_on": null
+      }
+    },
+    {
+      "id": "indian-overseas-bank",
+      "name": "Indian Overseas Bank",
+      "page": "https://www.overpaidemi.com/home-loan-interest-rates/indian-overseas-bank/",
+      "source": "https://www.iob.bank.in/en/lending-interest-rates",
+      "status": "confirmed",
+      "rate_from": 7.95,
+      "rate_to": 9.05,
+      "by_score": {
+        "700-749": {
+          "salaried": 8.7,
+          "self_employed": 8.8
+        },
+        "750-799": {
+          "salaried": 8.3,
+          "self_employed": 8.4
+        },
+        "800+": {
+          "salaried": 7.95,
+          "self_employed": 8.05
+        }
+      },
+      "linked_to": "RLLR 8.85%",
+      "in_force_from": "2026-12-05",
+      "checked_on": "2026-12-24",
+      "rules": {
+        "income": "You must keep 50% of gross pay below ₹75,000 a month, 40% to ₹1 lakh, 30% to ₹5 lakh and 15% above. The first step is printed only for its green home loan.",
+        "lowest_score": null,
+        "age_to_apply": [
+          18,
+          60
+        ],
+        "repaid_by_age": {
+          "salaried": 70,
+          "self": 70
+        },
+        "takeover": "No lower rate for a takeover. Your present lender must be on its approved list.",
+        "plot_only": "Easy Plot: build within 5 years, or the rate goes above 12%. Closing it without building costs 2%.",
+        "source": "https://www.iob.bank.in/en/housing-loan-subhagruha",
+        "read_on": "2026-12-24",
+        "confirmed_with_bank_on": null
+      }
+    },
+    {
+      "id": "canara-bank",
+      "name": "Canara Bank",
+      "page": "https://www.overpaidemi.com/home-loan-interest-rates/canara-bank/",
+      "source": "https://www.canarabank.bank.in/pages/rates-of-interest-for-retail-lending-schemes-linked-to-rllr",
+      "status": "confirmed",
+      "rate_from": 7.9,
+      "rate_to": 10.75,
+      "by_score": null,
+      "linked_to": "RLLR 8.75%",
+      "in_force_from": "2026-12-05",
+      "checked_on": "2026-12-24",
+      "rules": {
+        "income": "Up to 72 times gross monthly pay, or 6 times average yearly income. No share for EMIs is published.",
+        "lowest_score": null,
+        "age_to_apply": [
+          18,
+          59
+        ],
+        "repaid_by_age": {
+          "salaried": 75,
+          "self": 75
+        },
+        "takeover": "Takeovers get 0.05% off, but never below its lowest rate.",
+        "plot_only": "Canara Site: only plots allotted by an authority or in approved layouts. It insists on a guarantor or co-borrower.",
+        "source": "https://www.canarabank.bank.in/pages/housing-loan",
+        "read_on": "2026-12-24",
+        "confirmed_with_bank_on": null
+      }
+    },
+    {
+      "id": "state-bank-of-india",
+      "name": "State Bank of India",
+      "page": "https://www.overpaidemi.com/home-loan-interest-rates/sbi/",
+      "source": "https://homeloans.sbi.bank.in/downloads/HL_ROI.jpg",
+      "status": "confirmed",
+      "rate_from": 8,
+      "rate_to": 9.3,
+      "by_score": null,
+      "linked_to": "EBLR 8.65%",
+      "in_force_from": "2026-12-15",
+      "checked_on": "2026-12-24",
+      "rules": {
+        "income": "All EMIs take 20% to 70% of net income by income slab. The slabs are not published.",
+        "lowest_score": null,
+        "age_to_apply": [
+          18,
+          69
+        ],
+        "repaid_by_age": {
+          "salaried": 70,
+          "self": 70
+        },
+        "takeover": "No special takeover rate is published. The old bank’s closing charge can be added to the loan.",
+        "plot_only": "It lends up to 75% on a plot, for 10 to 15 years, with the house built in 3 years. It publishes no current plot rate, so ask us.",
+        "source": "https://homeloans.sbi.bank.in/products/view/regular-home-loan",
+        "read_on": "2026-12-24",
+        "confirmed_with_bank_on": null
+      }
+    },
+    {
+      "id": "punjab-and-sind-bank",
+      "name": "Punjab & Sind Bank",
+      "page": "https://www.overpaidemi.com/home-loan-interest-rates/punjab-and-sind-bank/",
+      "source": "https://punjabandsind.bank.in/content/prlr",
+      "status": "confirmed",
+      "rate_from": 8.1,
+      "rate_to": 12,
+      "by_score": {
+        "650-699": {
+          "salaried": 10.35,
+          "self_employed": 10.35
+        },
+        "700-749": {
+          "salaried": 9.05,
+          "self_employed": 9.05
+        },
+        "750-799": {
+          "salaried": 8.35,
+          "self_employed": 8.35
+        },
+        "800+": {
+          "salaried": 8.2,
+          "self_employed": 8.2
+        }
+      },
+      "linked_to": "PRLR 8.10%",
+      "in_force_from": "2026-12-05",
+      "checked_on": "2026-12-24",
+      "rules": {
+        "income": "You must keep 40% of pay up to ₹5 lakh a year, 30% to ₹10 lakh and 20% above. It prints this for two of its home loans, not for all.",
+        "lowest_score": null,
+        "age_to_apply": [
+          18,
+          69
+        ],
+        "repaid_by_age": {
+          "salaried": 70,
+          "self": 70
+        },
+        "takeover": "Takeovers under Apna Ghar Premium have no processing fee.",
+        "plot_only": "Only plots from an authority, or from a builder who borrows from this bank.",
+        "source": "https://punjabandsind.bank.in/content/housing",
+        "read_on": "2026-12-24",
+        "confirmed_with_bank_on": null
+      }
+    },
+    {
+      "id": "punjab-national-bank",
+      "name": "Punjab National Bank",
+      "page": "https://www.overpaidemi.com/home-loan-interest-rates/punjab-national-bank/",
+      "source": "https://pnb.bank.in/Retail-Advances-interst-rate-on-advances-linked-to-mclr.html",
+      "status": "being rechecked",
+      "rules": {
+        "income": "The bank publishes no current share for EMIs.",
+        "lowest_score": null,
+        "age_to_apply": [
+          18,
+          69
+        ],
+        "repaid_by_age": {
+          "salaried": 70,
+          "self": 70
+        },
+        "takeover": "From ₹25 lakh, the bank pays legal and valuation charges up to ₹15,000 until 31 December 2026.",
+        "plot_only": "It lends up to 75% on a plot, at most ₹1 crore, with the house built in 3 years. It publishes no plot rate, so ask us.",
+        "source": "https://pnb.bank.in/housingloanforpublic.html",
+        "read_on": "2026-12-24",
+        "confirmed_with_bank_on": null
+      }
+    },
+    {
+      "id": "indian-bank",
+      "name": "Indian Bank",
+      "page": "https://www.overpaidemi.com/home-loan-interest-rates/indian-bank/",
+      "source": "https://indianbank.bank.in/en/interest-rates-on-personal-segment-loan-products",
+      "status": "being rechecked",
+      "rules": {
+        "income": "You must keep 40% of gross pay. Above ₹15 lakh a year, alone or together, you must keep ₹50,000 a month.",
+        "lowest_score": null,
+        "age_to_apply": [
+          18,
+          69
+        ],
+        "repaid_by_age": {
+          "salaried": 70,
+          "self": 70
+        },
+        "takeover": "No processing fee on a takeover. The 30 years include the time already run at your present bank.",
+        "plot_only": "Plots in approved layouts only. EMIs start at once.",
+        "source": "https://indianbank.bank.in/en/ib-home-loan",
+        "read_on": "2026-12-24",
+        "confirmed_with_bank_on": null
+      }
+    },
+    {
+      "id": "central-bank-of-india",
+      "name": "Central Bank of India",
+      "page": "https://www.overpaidemi.com/home-loan-interest-rates/central-bank-of-india/",
+      "source": "https://centralbank.bank.in/en/retail-scheme-interest",
+      "status": "being rechecked",
+      "rules": {
+        "income": "All EMIs take 20% to 75% of net pay by yearly income. Its online-loan page shows slightly different steps.",
+        "lowest_score": "It needs a credit score of 700, or 750 for a fifth home.",
+        "age_to_apply": [
+          18,
+          74
+        ],
+        "repaid_by_age": {
+          "salaried": 75,
+          "self": 75
+        },
+        "takeover": "No special takeover rate is published.",
+        "plot_only": "It lends on a plot only together with building the house.",
+        "source": "https://centralbank.bank.in/en/node/417",
+        "read_on": "2026-12-24",
+        "confirmed_with_bank_on": null
+      }
+    },
+    {
+      "id": "bank-of-maharashtra",
+      "name": "Bank of Maharashtra",
+      "page": "https://www.overpaidemi.com/home-loan-interest-rates/bank-of-maharashtra/",
+      "source": "https://bankofmaharashtra.bank.in/retail-interest-rates",
+      "status": "being rechecked",
+      "rules": {
+        "income": "Its pages say up to 75% or 80%. We use its older and lower steps of 60% to 70% to be safe.",
+        "lowest_score": null,
+        "age_to_apply": [
+          21,
+          74
+        ],
+        "repaid_by_age": {
+          "salaried": 75,
+          "self": 75
+        },
+        "takeover": "Needs 12 months of clean payments. Government staff pay no processing fee.",
+        "plot_only": "It lends on a plot only together with building the house.",
+        "source": "https://bankofmaharashtra.bank.in/personal-banking/loans/home-loan",
+        "read_on": "2026-12-24",
+        "confirmed_with_bank_on": null
+      }
+    },
+    {
+      "id": "bank-of-india",
+      "name": "Bank of India",
+      "page": "https://www.overpaidemi.com/home-loan-interest-rates/bank-of-india/",
+      "source": "https://bankofindia.bank.in/interest-rate",
+      "status": "being rechecked",
+      "rules": {
+        "income": "No share for EMIs was found.",
+        "lowest_score": "It treats scores below 700 as special cases only.",
+        "age_to_apply": [
+          18,
+          69
+        ],
+        "repaid_by_age": {
+          "salaried": 70,
+          "self": 70
+        },
+        "takeover": "Takeovers pay the capped fee until 31 March 2027, whatever the score.",
+        "plot_only": "It lends on a plot if you build within 5 years. Ask us for the rate.",
+        "source": "https://bankofindia.bank.in/home-loan/star-home-loan",
+        "read_on": "2026-12-24",
+        "confirmed_with_bank_on": null
+      }
+    }
+  ]
+}
