@@ -1,0 +1,48 @@
+name: Daily rates and site check
+on:
+  schedule:
+    - cron: '30 14 * * *' # 8:00 pm in India, after the site reads the banks at 6:30 pm
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Copy the rates and test the site
+        run: node check.mjs
+      - name: Save what changed
+        if: always()
+        run: |
+          git config user.name "rates-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data LAST_CHECK.md
+          git diff --cached --quiet || (git commit -m "Rates as confirmed on overpaidemi.com" && git push)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
