@@ -1,8 +1,8 @@
 bank,lowest_rate,highest_rate,score_800_plus_salaried,score_800_plus_self_employed,score_750_799_salaried,score_750_799_self_employed,score_700_749_salaried,score_700_749_self_employed,score_650_699_salaried,score_650_699_self_employed,linked_to,in_force_from,checked_on,source
-Union Bank of India,7.85,10.1,7.9,7.9,8.1,8.15,,,,,EBLR 8.75%,2026-12-05,2026-12-24,https://www.unionbankofindia.bank.in/pdf/retail_roi.pdf
-UCO Bank,7.9,10,8.1,8.1,8.3,8.3,8.6,8.6,9.6,9.6,UCO Float 8.80%,2026-12-05,2026-12-24,https://www.uco.bank.in/repo-latest
-Bank of Baroda,7.9,9.65,,,,,,,,,BRLLR 8.65%,2026-12-05,2026-12-24,https://bankofbaroda.bank.in/interest-rate-and-service-charges/retail-loans-interest-rates
-Canara Bank,7.9,10.75,,,,,,,,,RLLR 8.75%,2026-12-05,2026-12-24,https://www.canarabank.bank.in/pages/rates-of-interest-for-retail-lending-schemes-linked-to-rllr
-Indian Overseas Bank,7.95,9.05,7.95,8.05,8.3,8.4,8.7,8.8,,,RLLR 8.85%,2026-12-05,2026-12-24,https://www.iob.bank.in/en/lending-interest-rates
+Union Bank of India,7.85,10.1,7.9,7.9,8.1,8.15,,,,,EBLR 8.75%,2026-12-05,2026-12-25,https://www.unionbankofindia.bank.in/pdf/retail_roi.pdf
+UCO Bank,7.9,10,8.1,8.1,8.3,8.3,8.6,8.6,9.6,9.6,UCO Float 8.80%,2026-12-05,2026-12-25,https://www.uco.bank.in/repo-latest
+Bank of Baroda,7.9,9.65,,,,,,,,,BRLLR 8.65%,2026-12-05,2026-12-25,https://bankofbaroda.bank.in/interest-rate-and-service-charges/retail-loans-interest-rates
+Canara Bank,7.9,10.75,,,,,,,,,RLLR 8.75%,2026-12-05,2026-12-25,https://www.canarabank.bank.in/pages/rates-of-interest-for-retail-lending-schemes-linked-to-rllr
+Indian Overseas Bank,7.95,9.05,7.95,8.05,8.3,8.4,8.7,8.8,,,RLLR 8.85%,2026-12-05,2026-12-25,https://www.iob.bank.in/en/lending-interest-rates
 State Bank of India,8,9.3,,,,,,,,,EBLR 8.65%,2026-12-15,2026-12-24,https://homeloans.sbi.bank.in/downloads/HL_ROI.jpg
-Punjab & Sind Bank,8.1,12,8.2,8.2,8.35,8.35,9.05,9.05,10.35,10.35,PRLR 8.10%,2026-12-05,2026-12-24,https://punjabandsind.bank.in/content/prlr
+Punjab & Sind Bank,8.1,12,8.2,8.2,8.35,8.35,9.05,9.05,10.35,10.35,PRLR 8.10%,2026-12-05,2026-12-25,https://punjabandsind.bank.in/content/prlr
