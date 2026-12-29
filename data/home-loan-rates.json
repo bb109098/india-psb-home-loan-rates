@@ -31,7 +31,7 @@
       },
       "linked_to": "EBLR 8.75%",
       "in_force_from": "2026-12-05",
-      "checked_on": "2026-12-28",
+      "checked_on": "2026-12-29",
       "rules": {
         "income": "The bank publishes no share for EMIs.",
         "lowest_score": null,
@@ -78,7 +78,7 @@
       },
       "linked_to": "UCO Float 8.80%",
       "in_force_from": "2026-12-05",
-      "checked_on": "2026-12-28",
+      "checked_on": "2026-12-29",
       "rules": {
         "income": "All deductions and EMIs take up to 60%, 70% or 75% of gross pay. Above ₹50,000 you must keep ₹20,000, and above ₹1 lakh ₹30,000. The page is older, so the bank may have changed it.",
         "lowest_score": "It needs a score of 650, or 600 if your salary comes to a UCO account.",
@@ -108,7 +108,7 @@
       "by_score": null,
       "linked_to": "BRLLR 8.65%",
       "in_force_from": "2026-12-05",
-      "checked_on": "2026-12-28",
+      "checked_on": "2026-12-29",
       "rules": {
         "income": "The bank shows two income tables, on net and on gross pay. We work out both and use the lower.",
         "lowest_score": null,
@@ -151,7 +151,7 @@
       },
       "linked_to": "RLLR 8.85%",
       "in_force_from": "2026-12-05",
-      "checked_on": "2026-12-28",
+      "checked_on": "2026-12-29",
       "rules": {
         "income": "You must keep 50% of gross pay below ₹75,000 a month, 40% to ₹1 lakh, 30% to ₹5 lakh and 15% above. The first step is printed only for its green home loan.",
         "lowest_score": null,
@@ -181,7 +181,7 @@
       "by_score": null,
       "linked_to": "RLLR 8.75%",
       "in_force_from": "2026-12-05",
-      "checked_on": "2026-12-28",
+      "checked_on": "2026-12-29",
       "rules": {
         "income": "Up to 72 times gross monthly pay, or 6 times average yearly income. No share for EMIs is published.",
         "lowest_score": null,
@@ -211,7 +211,7 @@
       "by_score": null,
       "linked_to": "EBLR 8.65%",
       "in_force_from": "2026-12-15",
-      "checked_on": "2026-12-28",
+      "checked_on": "2026-12-29",
       "rules": {
         "income": "All EMIs take 20% to 70% of net income by income slab. The slabs are not published.",
         "lowest_score": null,
@@ -258,7 +258,7 @@
       },
       "linked_to": "PRLR 8.10%",
       "in_force_from": "2026-12-05",
-      "checked_on": "2026-12-28",
+      "checked_on": "2026-12-29",
       "rules": {
         "income": "You must keep 40% of pay up to ₹5 lakh a year, 30% to ₹10 lakh and 20% above. It prints this for two of its home loans, not for all.",
         "lowest_score": null,
